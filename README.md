@@ -1,2 +1,16 @@
-# GhostCam-Downloads
-GhostCam для Windows x64 • Скачать программу в Releases • Windows webcam effects
+# GhostCam для Windows x64
+
+## [⬇ Скачать GhostCam v2 · ZIP · 133 МБ](https://github.com/repinovich2040-droid/GhostCam-Downloads/releases/download/v2/GhostCam-v2.zip)
+
+Распакуйте архив и запустите **GhostCam-v2.exe**. Устанавливать Python не нужно.
+
+1. Закрепите камеру и нажмите **Снять фон через 6 с**.
+2. Выйдите из кадра до конца отсчёта и вернитесь.
+3. Покажите 🤙 для взрыва или 🙏 для портала. Держите жест полсекунды.
+4. Опустите руки на секунду и повторите жест, чтобы вернуться. Можно нажать пробел в окне программы.
+
+Подмигните правым глазом для золотого блика. Для проверки нажмите F8.
+
+В OBS добавьте захват окна **GhostCam Output** и включите виртуальную камеру. В Discord выберите **OBS Virtual Camera**. Подробная инструкция есть в ZIP.
+
+[Страница выпуска и контрольная сумма](https://github.com/repinovich2040-droid/GhostCam-Downloads/releases/tag/v2)
